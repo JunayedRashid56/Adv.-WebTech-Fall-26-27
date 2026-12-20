@@ -5,4 +5,5 @@ export interface Student {
   avatar: string;
   gpa: number;
   major: string;
+  courses: string[];
 }

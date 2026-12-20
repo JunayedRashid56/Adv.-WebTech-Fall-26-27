@@ -9,6 +9,7 @@ const students: Student[] = [
     avatar: "https://i.pravatar.cc/150?img=12",
     gpa: 3.85,
     major: "Computer Science",
+    courses: ["Data Structures", "Database", "Networking"],
   },
   {
     name: "Karim Hasan",
@@ -16,6 +17,7 @@ const students: Student[] = [
     avatar: "https://i.pravatar.cc/150?img=13",
     gpa: 3.65,
     major: "Software Engineering",
+    courses: ["Web Development", "OOP", "Algorithms"],
   },
   {
     name: "Nusrat Jahan",
@@ -23,6 +25,7 @@ const students: Student[] = [
     avatar: "https://i.pravatar.cc/150?img=47",
     gpa: 3.95,
     major: "Computer Science",
+    courses: ["Machine Learning", "AI", "Statistics"],
   },
   {
     name: "Sadia Islam",
@@ -30,6 +33,7 @@ const students: Student[] = [
     avatar: "https://i.pravatar.cc/150?img=44",
     gpa: 3.75,
     major: "Information Technology",
+    courses: ["Cyber Security", "Networking", "Cloud Computing"],
   },
 ];
 
@@ -47,6 +51,7 @@ export default function Home() {
             avatar={student.avatar}
             gpa={student.gpa}
             major={student.major}
+            courses={student.courses}
           />
         ))}
       </div>
