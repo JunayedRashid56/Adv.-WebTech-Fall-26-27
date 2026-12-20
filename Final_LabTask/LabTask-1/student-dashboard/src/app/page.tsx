@@ -1,6 +1,7 @@
 import StudentCard from "@/components/StudentCard";
 import type { Student } from "@/types/student";
 import StatBadge from "@/components/StatBadge";
+import DashboardHeader from "@/components/DashboardHeader";
 
 const students: Student[] = [
   {
@@ -40,7 +41,10 @@ const students: Student[] = [
 export default function Home() {
   return (
     <main className="dashboard">
-      <h1>Student Dashboard</h1>
+      <DashboardHeader
+        title="Student Dashboard"
+        tagline="Manage your academic journey in one place."
+      />
 
       <div className="dashboard-stats">
         <StatBadge label="Total Students" value={students.length} />
