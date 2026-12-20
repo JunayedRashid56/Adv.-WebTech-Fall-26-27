@@ -1,6 +1,6 @@
-
 import StudentCard from "@/components/StudentCard";
 import type { Student } from "@/types/student";
+import StatBadge from "@/components/StatBadge";
 
 const students: Student[] = [
   {
@@ -41,6 +41,14 @@ export default function Home() {
   return (
     <main className="dashboard">
       <h1>Student Dashboard</h1>
+
+      <div className="dashboard-stats">
+        <StatBadge label="Total Students" value={students.length} />
+
+        <StatBadge label="Total Courses" value="12" />
+
+        <StatBadge label="Average GPA" value="3.80" />
+      </div>
 
       <div className="student-grid">
         {students.map((student) => (

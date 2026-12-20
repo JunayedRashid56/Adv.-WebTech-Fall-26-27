@@ -1,6 +1,7 @@
 
 import type { Student } from "@/types/student";
 import CourseTag from "./CourseTag";
+import StatBadge from "./StatBadge";
 
 type StudentCardProps = Student;
 
@@ -32,7 +33,7 @@ export default function StudentCard({
 
       <p>Major: {major}</p>
 
-      <p>GPA: {gpa}</p>
+      <StatBadge label="GPA" value={gpa} />
 
       <div className="courses">
         <h3>Enrolled Courses</h3>
